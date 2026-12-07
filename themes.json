@@ -1,0 +1,28 @@
+{
+  "themes": [
+    {
+      "id": "milky_white",
+      "name": "Milky White",
+      "url": "https://raw.githubusercontent.com/dasdaas158-sketch/spacereader-themes/main/theme_milky_white.webp",
+      "isPro": false
+    },
+    {
+      "id": "cyber_blue",
+      "name": "Cyber Blue",
+      "url": "https://raw.githubusercontent.com/dasdaas158-sketch/spacereader-themes/main/theme_cyber_blue.webp",
+      "isPro": false
+    },
+    {
+      "id": "aurora_dark",
+      "name": "Aurora Dark",
+      "url": "https://raw.githubusercontent.com/dasdaas158-sketch/spacereader-themes/main/theme_aurora_dark.webp",
+      "isPro": true
+    },
+    {
+      "id": "cosmic_gold",
+      "name": "Cosmic Gold",
+      "url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/spacereader-themes/main/theme_cosmic_gold.webp",
+      "isPro": true
+    }
+  ]
+}
